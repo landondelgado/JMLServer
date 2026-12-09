@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SS"
+  ],
+  "key": {
+    "S": {
+      "item": "tfc:sand/green"
+    }
+  },
+  "result": {
+    "item": "weathertfc:sand/sand_layer/green",
+    "count": 4
+  }
+}

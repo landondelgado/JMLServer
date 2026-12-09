@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B",
+    "D"
+  ],
+  "key": {
+    "D": [
+      {
+        "tag": "tfc:gem_dust"
+      },
+      {
+        "tag": "forge:dusts/redstone"
+      }
+    ],
+    "B": {
+      "item": "tfc:brass_mechanisms"
+    }
+  },
+  "result": {
+    "item": "weather2:weather_item"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "minecraft:chain"
+  },
+  "result": {
+    "fluid": "tfc:metal/cast_iron",
+    "amount": 6
+  },
+  "temperature": 800,
+  "time": 70
+}

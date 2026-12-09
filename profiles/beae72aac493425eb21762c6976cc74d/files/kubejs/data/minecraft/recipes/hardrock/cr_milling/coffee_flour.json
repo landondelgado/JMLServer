@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "coffee_delight:coffee_beans_cooked"
+    }
+  ],
+  "results": [
+    {
+      "item": "coffee_delight:coffee_flour"
+    }
+  ],
+  "processingTime": 400
+}

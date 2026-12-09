@@ -1,0 +1,43 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "recipe": {
+        "type": "sewingkit:sewing",
+        "materials": [
+          {
+            "ingredient": {
+              "item": "sewingkit:leather_sheet"
+            },
+            "count": 5
+          },
+          {
+            "ingredient": {
+              "tag": "forge:nuggets/gold"
+            },
+            "count": 1
+          },
+          {
+            "ingredient": {
+              "tag": "tfc:gem_dust/minor"
+            },
+            "count": 1
+          },
+          {
+            "ingredient": {
+              "item": "minecraft:string"
+            },
+            "count": 2
+          }
+        ],
+        "tool": {
+          "type": "sewingkit:tool_ingredient",
+          "tool_type": "sewingkit_sew"
+        },
+        "result": {
+          "item": "kubejs:slot_pocket"
+        }
+      }
+    }
+  ]
+}

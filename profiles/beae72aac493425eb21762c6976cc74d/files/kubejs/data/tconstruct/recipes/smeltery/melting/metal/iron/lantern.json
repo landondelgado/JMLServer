@@ -1,0 +1,20 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": [
+    {
+      "item": "minecraft:lantern"
+    },
+    {
+      "item": "minecraft:soul_lantern"
+    },
+    {
+      "item": "beyond_earth:coal_lantern"
+    }
+  ],
+  "result": {
+    "fluid": "tfc:metal/cast_iron",
+    "amount": 100
+  },
+  "temperature": 800,
+  "time": 62
+}

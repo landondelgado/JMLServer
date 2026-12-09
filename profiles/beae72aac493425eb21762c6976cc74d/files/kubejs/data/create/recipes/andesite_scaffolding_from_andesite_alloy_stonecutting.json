@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rsr",
+    "r r"
+  ],
+  "key": {
+    "s": {
+      "tag": "forge:wires"
+    },
+    "r": {
+      "tag": "forge:rods/andesite_alloy"
+    }
+  },
+  "result": {
+    "item": "create:andesite_scaffolding",
+    "count": 4
+  }
+}

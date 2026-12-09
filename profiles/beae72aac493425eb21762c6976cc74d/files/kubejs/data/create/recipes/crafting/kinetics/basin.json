@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "tag": "forge:sheets"
+  },
+  "second_input": {
+    "tag": "forge:double_sheets"
+  },
+  "tier": 0,
+  "result": {
+    "item": "create:basin"
+  }
+}

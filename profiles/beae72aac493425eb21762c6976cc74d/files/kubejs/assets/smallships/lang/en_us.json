@@ -1,0 +1,15 @@
+{
+  "item.smallships.acacia_cog": "Acacia Small Ship",
+  "item.smallships.birch_cog": "Birch Small Ship",
+  "item.smallships.jungle_cog": "Jungle Small Ship",
+  "item.smallships.spruce_cog": "Spruce Small Ship",
+  "item.smallships.oak_cog": "Oak Small Ship",
+  "item.smallships.dark_oak_cog": "Dark Oak Small Ship",
+
+  "item.smallships.oak_brigg": "Oak Transport Ship",
+  "item.smallships.spruce_brigg": "Spruce Transport Ship",
+  "item.smallships.birch_brigg": "Birch Transport Ship",
+  "item.smallships.jungle_brigg": "Jungle Transport Ship",
+  "item.smallships.acacia_brigg": "Acacia Transport Ship",
+  "item.smallships.dark_oak_brigg": "Dark Oak Transport Ship"
+}

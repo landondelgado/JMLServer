@@ -1,0 +1,25 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "firmalife:food/toast"
+      }
+    },
+    {
+      "tag": "firmalife:foods/preserves"
+    }
+  ],
+  "primary_ingredient": {
+    "item": "firmalife:food/toast"
+  },
+  "result": {
+    "stack": {
+      "item": "firmalife:food/toast_with_jam"
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  }
+}

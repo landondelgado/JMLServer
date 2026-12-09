@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LFL",
+    "GPG",
+    "LBL"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:2panes"
+    },
+    "F": {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "ingredient": "tfc:blue_dye",
+        "amount": 1000
+      }
+    },
+    "P": {
+      "item": "adchimneys:stone_pump"
+    },
+    "L": {
+      "tag": "tfc:lumber"
+    },
+    "B": {
+      "item": "tfc:brass_mechanisms"
+    }
+  },
+  "result": {
+    "item": "firmalife:climate_station"
+  }
+}

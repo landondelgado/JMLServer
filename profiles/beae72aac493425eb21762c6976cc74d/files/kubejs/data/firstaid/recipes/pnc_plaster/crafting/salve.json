@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    [
+      {
+        "item": "htm:plant_fabric"
+      },
+      {
+        "item": "immersiveengineering:hemp_fabric"
+      }
+    ],
+    {
+      "item": "kubejs:misc_mats/healing_salve"
+    }
+  ],
+  "result": {
+    "item": "pneumaticcraft:bandage",
+    "count": 4
+  }
+}

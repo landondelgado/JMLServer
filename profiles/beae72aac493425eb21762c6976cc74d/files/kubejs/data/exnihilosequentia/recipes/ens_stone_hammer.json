@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " WR",
+    " SW",
+    "S  "
+  ],
+  "key": {
+    "R": {
+      "tag": "forge:stone"
+    },
+    "S": {
+      "tag": "forge:rods/wooden"
+    },
+    "W": {
+      "tag": "forge:wires/copper"
+    }
+  },
+  "result": {
+    "item": "exnihilosequentia:stone_hammer"
+  }
+}

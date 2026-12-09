@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "immersiveengineering:sawblade"
+  },
+  "second_input": {
+    "tag": "forge:dusts/diamond"
+  },
+  "tier": 2,
+  "result": {
+    "item": "immersiveengineering:rockcutter"
+  }
+}

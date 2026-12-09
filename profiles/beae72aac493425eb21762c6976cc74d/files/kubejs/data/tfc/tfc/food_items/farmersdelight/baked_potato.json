@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "minecraft:baked_potato"
+  },
+  "category": "vegetable",
+  "hunger": 3,
+  "saturation": 3,
+  "decay_modifier": 1.5,
+  "vegetables": 2.5
+}

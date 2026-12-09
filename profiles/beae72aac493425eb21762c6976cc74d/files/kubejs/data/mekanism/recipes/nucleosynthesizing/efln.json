@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:nucleosynthesizing",
+  "itemInput": {
+    "ingredient": {
+      "item": "minecraft:fire_charge"
+    }
+  },
+  "gasInput": {
+    "amount": 75,
+    "gas": "mekanism:antimatter"
+  },
+  "output": {
+    "item": "tconstruct:efln_ball"
+  },
+  "duration": 500
+}

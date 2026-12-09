@@ -1,0 +1,25 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "input": {
+    "base_ingredient": {
+      "tag": "forge:ingots/cast_iron"
+    },
+    "count": 4
+  },
+  "additives": [
+    {
+      "tag": "forge:dusts/coal_coke"
+    }
+  ],
+  "results": [
+    {
+      "item": "tfc:metal/ingot/wrought_iron",
+      "count": 4
+    }
+  ],
+  "slag": {
+    "tag": "forge:slag"
+  },
+  "time": 1600,
+  "energy": 819200
+}

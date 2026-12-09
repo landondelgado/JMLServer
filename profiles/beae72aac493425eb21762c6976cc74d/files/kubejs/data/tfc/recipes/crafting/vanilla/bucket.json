@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "tag": "tfc:buckets/metal/colored_steel"
+  },
+  "second_input": {
+    "tag": "forge:plates/steel"
+  },
+  "tier": 5,
+  "result": {
+    "item": "minecraft:bucket"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "tfc:anvil",
+  "input": {
+    "tag": "forge:plates/compressed_iron"
+  },
+  "result": {
+    "item": "pneumaticcraft:pressure_tube"
+  },
+  "tier": 3,
+  "rules": [
+    "bend_last",
+    "bend_second_last"
+  ]
+}

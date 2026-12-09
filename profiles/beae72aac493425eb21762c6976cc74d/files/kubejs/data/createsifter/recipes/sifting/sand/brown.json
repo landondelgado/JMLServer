@@ -1,0 +1,34 @@
+{
+  "type": "createsifter:sifting",
+  "ingredients": [
+    {
+      "item": "createsifter:brass_mesh"
+    },
+    {
+      "item": "tfc:sand/brown"
+    }
+  ],
+  "results": [
+    {
+      "item": "tfc:ore/topaz",
+      "chance": 0.011
+    },
+    {
+      "item": "kubejs:misc_mats/ceramic_shards",
+      "chance": 0.35
+    },
+    {
+      "item": "tfc:ore/gypsum",
+      "chance": 0.12
+    },
+    {
+      "item": "tfc:ore/sylvite",
+      "chance": 0.08
+    },
+    {
+      "item": "minecraft:bone",
+      "chance": 0.1
+    }
+  ],
+  "processingTime": 500
+}

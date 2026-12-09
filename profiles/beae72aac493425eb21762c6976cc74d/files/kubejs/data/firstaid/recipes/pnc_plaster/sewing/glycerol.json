@@ -1,0 +1,32 @@
+{
+  "type": "sewingkit:sewing",
+  "materials": [
+    {
+      "ingredient": [
+        {
+          "item": "immersiveengineering:hemp_fabric"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "pneumaticcraft:glycerol"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "kubejs:misc_mats/healing_salve"
+      },
+      "count": 1
+    }
+  ],
+  "tool": {
+    "tag": "forge:shears"
+  },
+  "result": {
+    "item": "pneumaticcraft:bandage",
+    "count": 12
+  }
+}

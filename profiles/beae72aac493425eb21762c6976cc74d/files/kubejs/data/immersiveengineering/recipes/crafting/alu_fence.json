@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "tag": "forge:rods/aluminum"
+  },
+  "second_input": {
+    "tag": "forge:rods/aluminum"
+  },
+  "tier": 0,
+  "result": {
+    "item": "immersiveengineering:alu_fence"
+  }
+}

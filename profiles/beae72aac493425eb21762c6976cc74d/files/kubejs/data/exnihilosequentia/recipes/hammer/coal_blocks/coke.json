@@ -1,0 +1,12 @@
+{
+  "type": "exnihilosequentia:hammer",
+  "input": {
+    "tag": "forge:storage_blocks/coal_coke"
+  },
+  "results": [
+    {
+      "item": "immersiveengineering:coal_coke",
+      "count": 9
+    }
+  ]
+}

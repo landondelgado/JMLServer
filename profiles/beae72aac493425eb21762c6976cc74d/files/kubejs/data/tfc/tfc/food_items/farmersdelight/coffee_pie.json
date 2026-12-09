@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "coffee_delight:coffee_pie"
+  },
+  "hunger": 8,
+  "saturation": 4,
+  "decay_modifier": 1.2,
+  "grain": 3.0,
+  "fruit": 2.0
+}

@@ -1,0 +1,30 @@
+{
+  "disconnect.loginFailedInfo.serversUnavailable": "The authentication servers are currently down for maintenance.",
+
+  "item.minecraft.diamond": "Rare Diamond",
+  "item.minecraft.emerald": "Rare Emerald",
+  "advancements.story.mine_diamond.title": "Yeeaaaa Diamonds!",
+
+  "item.minecraft.bowl": "Wooden Bowl",
+  "block.minecraft.chain": "Cast Iron Chain",
+
+  "block.minecraft.torch": "Permanent Torch",
+  "block.minecraft.wall_torch": "Wall Permanent Torch",
+  "block.minecraft.candle": "Permanent Candle",
+  "block.minecraft.white_candle": "Permanent White Candle",
+  "block.minecraft.orange_candle": "Permanent Orange Candle",
+  "block.minecraft.magenta_candle": "Permanent Magenta Candle",
+  "block.minecraft.light_blue_candle": "Permanent Light Blue Candle",
+  "block.minecraft.yellow_candle": "Permanent Yellow Candle",
+  "block.minecraft.lime_candle": "Permanent Lime Candle",
+  "block.minecraft.pink_candle": "Permanent Pink Candle",
+  "block.minecraft.gray_candle": "Permanent Gray Candle",
+  "block.minecraft.light_gray_candle": "Permanent Light Gray Candle",
+  "block.minecraft.cyan_candle": "Permanent Cyan Candle",
+  "block.minecraft.purple_candle": "Permanent Purple Candle",
+  "block.minecraft.blue_candle": "Permanent Blue Candle",
+  "block.minecraft.brown_candle": "Permanent Brown Candle",
+  "block.minecraft.green_candle": "Permanent Green Candle",
+  "block.minecraft.red_candle": "Permanent Red Candle",
+  "block.minecraft.black_candle": "Permanent Black Candle"
+}

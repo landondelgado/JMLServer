@@ -1,0 +1,12 @@
+{
+  "type": "tfc:loom",
+  "ingredient": {
+    "item": "immersiveengineering:hemp_fiber"
+  },
+  "input_count": 32,
+  "result": {
+    "item": "tfc:burlap_cloth"
+  },
+  "steps_required": 32,
+  "in_progress_texture": "tfc:block/burlap"
+}

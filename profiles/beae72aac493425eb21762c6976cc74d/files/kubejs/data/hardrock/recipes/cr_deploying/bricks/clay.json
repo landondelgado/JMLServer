@@ -1,0 +1,18 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "minecraft:clay_ball"
+    },
+    {
+      "item": "tconstruct:ingot_cast"
+    }
+  ],
+  "results": [
+    {
+      "item": "tfc:ceramic/unfired_brick",
+      "chance": 0.7
+    }
+  ],
+  "keepHeldItem": true
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " s ",
+    "scs",
+    " s "
+  ],
+  "key": {
+    "c": {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "tfc:apples/no_vanilla"
+      }
+    },
+    "s": {
+      "item": "tfcorewashing:gold_powder"
+    }
+  },
+  "result": {
+    "item": "minecraft:golden_apple"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "create:mechanical_crafting",
+  "pattern": [
+    "ASCSA",
+    "AAEAA",
+    "BZAZB"
+  ],
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "S": {
+      "item": "create:shaft"
+    },
+    "C": {
+      "item": "create:belt_connector"
+    },
+    "E": {
+      "item": "create_sa:heat_engine"
+    },
+    "Z": {
+      "tag": "forge:ingots/zinc"
+    },
+    "B": {
+      "tag": "forge:storage_blocks/andesite_alloy"
+    }
+  },
+  "result": {
+    "item": "create_sa:andesite_exoskeleton_chestplate"
+  },
+  "acceptMirrored": false
+}

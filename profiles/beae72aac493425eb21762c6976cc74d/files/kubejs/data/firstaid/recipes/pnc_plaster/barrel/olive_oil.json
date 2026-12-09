@@ -1,0 +1,22 @@
+{
+  "type": "tfc:barrel_sealed",
+  "input_item": {
+    "ingredient": [
+      {
+        "item": "htm:plant_fabric"
+      },
+      {
+        "item": "immersiveengineering:hemp_fabric"
+      }
+    ]
+  },
+  "input_fluid": {
+    "ingredient": "tfc:olive_oil",
+    "amount": 50
+  },
+  "output_item": {
+    "item": "pneumaticcraft:bandage",
+    "count": 2
+  },
+  "duration": 4000
+}

@@ -1,0 +1,16 @@
+{
+  "type": "create:item_application",
+  "ingredients": [
+    {
+      "tag": "minecraft:logs"
+    },
+    {
+      "tag": "forge:tools/hammers"
+    }
+  ],
+  "results": [
+    {
+      "item": "choppingblock:chopping_block"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:combining",
+  "mainInput": {
+    "ingredient": {
+      "tag": "forge:glass/colorless"
+    }
+  },
+  "extraInput": {
+    "ingredient": {
+      "item": "mekanism:ingot_refined_glowstone"
+    },
+    "amount": 2
+  },
+  "output": {
+    "item": "minecraft:glowstone"
+  }
+}

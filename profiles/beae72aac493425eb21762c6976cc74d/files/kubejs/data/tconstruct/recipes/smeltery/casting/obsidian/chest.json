@@ -1,0 +1,13 @@
+{
+  "type": "tconstruct:casting_basin",
+  "cast": {
+    "item": "pneumaticcraft:reinforced_chest"
+  },
+  "cast_consumed": true,
+  "fluid": {
+    "tag": "tconstruct:molten_ender",
+    "amount": 1000
+  },
+  "result": "minecraft:ender_chest",
+  "cooling_time": 625
+}

@@ -1,0 +1,14 @@
+{
+  "type": "immersiveengineering:crusher",
+  "input": {
+    "item": "firmalife:spice/cinnamon"
+  },
+  "result": {
+    "base_ingredient": {
+      "item": "firmalife:spice/ground_cinnamon"
+    },
+    "count": 1
+  },
+  "secondaries": [],
+  "energy": 1200
+}

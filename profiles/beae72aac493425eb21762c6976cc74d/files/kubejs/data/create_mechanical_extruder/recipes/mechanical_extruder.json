@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "TFT",
+    " G "
+  ],
+  "key": {
+    "P": {
+      "item": "create:mechanical_press"
+    },
+    "F": {
+      "item": "pneumaticcraft:small_tank"
+    },
+    "T": [
+      {
+        "item": "tfc:metal/tuyere/blue_steel"
+      },
+      {
+        "item": "tfc:metal/tuyere/red_steel"
+      }
+    ],
+    "G": {
+      "tag": "forge:2panes"
+    }
+  },
+  "result": {
+    "item": "create_mechanical_extruder:mechanical_extruder",
+    "count": 1
+  }
+}

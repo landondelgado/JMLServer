@@ -1,0 +1,9 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "item": "minecraft:charcoal"
+  },
+  "result": {
+    "item": "tfc:powder/charcoal"
+  }
+}

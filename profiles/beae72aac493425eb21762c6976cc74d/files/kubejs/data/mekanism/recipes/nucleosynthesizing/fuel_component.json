@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:nucleosynthesizing",
+  "itemInput": {
+    "ingredient": {
+      "item": "tfc:powder/sulfur"
+    }
+  },
+  "gasInput": {
+    "amount": 250,
+    "gas": "mekanism:antimatter"
+  },
+  "output": {
+    "item": "kubejs:fuel_component"
+  },
+  "duration": 1500
+}

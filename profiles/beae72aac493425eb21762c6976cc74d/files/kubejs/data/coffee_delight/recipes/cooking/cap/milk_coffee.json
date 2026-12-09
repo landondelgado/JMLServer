@@ -1,0 +1,20 @@
+{
+  "type": "farmersrespite:brewing",
+  "ingredients": [
+    {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "ingredient": {
+          "tag": "tfc:milks"
+        },
+        "amount": 100
+      }
+    },
+    {"item": "coffee_delight:coffee_flour"}
+  ],
+  "result": {"item": "coffee_delight:cap_milk_coffee"},
+  "container": {"item": "coffee_delight:coffee_cap"},
+  "experience": 0.35,
+  "brewingtime": 160,
+  "needwater": true
+}

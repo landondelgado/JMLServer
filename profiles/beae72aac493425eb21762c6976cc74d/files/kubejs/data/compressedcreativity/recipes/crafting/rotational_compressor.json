@@ -1,0 +1,16 @@
+{
+  "type": "create:item_application",
+  "ingredients": [
+    {
+      "item": "create:encased_fan"
+    },
+    {
+      "item": "pneumaticcraft:vacuum_pump"
+    }
+  ],
+  "results": [
+    {
+      "item": "compressedcreativity:rotational_compressor"
+    }
+  ]
+}

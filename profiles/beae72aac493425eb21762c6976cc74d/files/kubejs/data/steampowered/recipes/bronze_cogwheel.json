@@ -1,0 +1,14 @@
+{
+  "type": "tfc:anvil",
+  "input": {
+    "tag": "forge:sheets/bronze_any"
+  },
+  "result": {
+    "item": "steampowered:bronze_cogwheel"
+  },
+  "tier": 2,
+  "rules": [
+    "hit_last",
+    "draw_second_last"
+  ]
+}

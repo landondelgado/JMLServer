@@ -1,0 +1,18 @@
+{
+  "type": "tfc:welding",
+  "first_input": [
+    {
+      "item": "tfc:metal/unfinished_helmet/blue_steel"
+    },
+    {
+      "item": "tfc:metal/unfinished_helmet/red_steel"
+    }
+  ],
+  "second_input": {
+    "item": "tconstruct:cobalt_reinforcement"
+  },
+  "tier": 5,
+  "result": {
+    "item": "tconstruct:plate_helmet"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "tag": "forge:fences/aluminum"
+  },
+  "second_input": {
+    "tag": "forge:fences/aluminum"
+  },
+  "tier": 0,
+  "result": {
+    "item": "immersiveengineering:alu_scaffolding_standard"
+  }
+}

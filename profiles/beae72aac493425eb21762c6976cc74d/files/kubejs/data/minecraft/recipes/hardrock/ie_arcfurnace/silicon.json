@@ -1,0 +1,25 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "input": {
+    "base_ingredient": {
+      "tag": "forge:dusts/quartz"
+    },
+    "count": 4
+  },
+  "additives": [
+    {
+      "tag": "forge:dusts/coal_coke"
+    }
+  ],
+  "results": [
+    {
+      "item": "refinedstorage:silicon",
+      "count": 4
+    }
+  ],
+  "time": 800,
+  "energy": 409600,
+  "slag": {
+    "tag": "forge:slag"
+  }
+}

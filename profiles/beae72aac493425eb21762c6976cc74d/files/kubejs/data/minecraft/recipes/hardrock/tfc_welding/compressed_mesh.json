@@ -1,0 +1,14 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "tag": "forge:wires/compressed_iron"
+  },
+  "second_input": {
+    "tag": "forge:wires/compressed_iron"
+  },
+  "tier": 2,
+  "result": {
+    "item": "kubejs:compressed_mesh",
+    "count": 4
+  }
+}

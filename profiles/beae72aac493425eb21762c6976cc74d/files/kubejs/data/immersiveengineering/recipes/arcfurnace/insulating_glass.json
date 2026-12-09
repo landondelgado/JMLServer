@@ -1,0 +1,22 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "input": {
+    "count": 16,
+    "base_ingredient": {
+      "tag": "forge:glass"
+    }
+  },
+  "additives": [
+    {
+      "tag": "forge:dusts/iron"
+    }
+  ],
+  "results": [
+    {
+      "item": "immersiveengineering:insulating_glass",
+      "count": 16
+    }
+  ],
+  "time": 400,
+  "energy": 409600
+}

@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:nucleosynthesizing",
+  "itemInput": {
+    "ingredient": {
+      "tag": "forge:nether_stars"
+    }
+  },
+  "gasInput": {
+    "amount": 25,
+    "gas": "mekanism:antimatter"
+  },
+  "output": {
+    "item": "minecraft:conduit"
+  },
+  "duration": 1000
+}

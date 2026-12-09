@@ -1,0 +1,15 @@
+{
+  "type": "tfc:anvil",
+  "input": {
+    "tag": "forge:ingots/irons"
+  },
+  "result": {
+    "item": "butchersdelight:cleaver"
+  },
+  "tier": 3,
+  "rules": [
+    "hit_last",
+    "bend_second_last",
+    "bend_third_last"
+  ]
+}
